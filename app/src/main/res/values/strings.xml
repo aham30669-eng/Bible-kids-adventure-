@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Bible Kids Adventure</string>
+    <string name="app_subtitle">Noor-e-Kalam • Quiz &amp; Puzzles</string>
+    <string name="home_welcome_badge">Family Edition • EN / Urdu</string>
+    <string name="home_daily_verse_label">Today\'s Verse • Aaj ki Ayat</string>
+    <string name="home_daily_verse_en">\"Your word is a lamp for my feet, a light on my path.\"</string>
+    <string name="home_daily_verse_ur">\"Tera kalam mere paon ke liye charagh aur meri raah ke liye roshni hai.\"</string>
+    <string name="home_daily_verse_ref">Psalm 119:105 • Zaboor 119:105</string>
+    <string name="mode_quiz_title">Bible Quiz</string>
+    <string name="mode_quiz_subtitle">Kalam-e-Muqaddas Quiz</string>
+    <string name="mode_quiz_desc">Old &amp; New Testament trivia with verses, timer &amp; lifelines</string>
+    <string name="mode_puzzle_title">Kids Jesus Puzzles</string>
+    <string name="mode_puzzle_subtitle">Bacho ke Liye Puzzles</string>
+    <string name="mode_puzzle_desc">Joyful drag &amp; swap Bible story jigsaw puzzles for ages 4–10</string>
+    <string name="rewards_title">Rewards &amp; Badges</string>
+    <string name="rewards_subtitle">Inaamat aur Tamghay</string>
+    <string name="cd_toggle_music">Toggle background music</string>
+    <string name="cd_toggle_sfx">Toggle sound effects</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_puzzle_preview">Toggle puzzle guide image</string>
+    <string name="cd_shuffle">Shuffle puzzle pieces</string>
+    <string name="cd_coins">Coins</string>
+    <string name="cd_stars">Stars</string>
+</resources>

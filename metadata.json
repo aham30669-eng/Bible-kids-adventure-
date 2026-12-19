@@ -1,0 +1,6 @@
+{
+  "name": "Bible Kids Adventure",
+  "description": "A joyful, bilingual family-friendly Bible quiz and kids jigsaw puzzle adventure game (Noor-e-Kalam) featuring Old & New Testament quizzes in English and Roman Urdu, Bible story puzzles, rewards, and gentle music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
